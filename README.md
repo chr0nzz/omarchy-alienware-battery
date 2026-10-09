@@ -87,3 +87,7 @@ npm test
 ```
 
 The shell hot-reloads new files, but an edited QML file keeps running until `omarchy restart shell`.
+
+## Community
+
+Questions, ideas, or want to show off your setup? Join the [xyzlab.dev Discord](https://discord.gg/eUb9CyuqHC).
