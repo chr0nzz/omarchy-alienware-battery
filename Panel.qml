@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -18,10 +19,10 @@ Panel {
   property int profileCursor: -1
   readonly property var barIdentity: hostWidget || root
 
-  readonly property color fg: bar ? bar.foreground : Color.foreground
+  readonly property color fg: bar ? bar.foreground : Commons.Color.foreground
   readonly property color dim: Qt.darker(fg, 1.4)
-  readonly property color urgentColor: bar ? bar.urgent : Color.urgent
-  readonly property color accent: Color.accent
+  readonly property color urgentColor: bar ? bar.urgent : Commons.Color.urgent
+  readonly property color accent: Commons.Color.accent
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
 
   readonly property var w: hostWidget

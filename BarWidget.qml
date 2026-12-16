@@ -3,6 +3,7 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Services.UPower
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -152,7 +153,7 @@ BarWidget {
   onShowProfilesChanged: if (!showProfiles) profile = Model.parseProfile("")
 
   readonly property color glyphColor: {
-    if (low) return bar ? bar.urgent : Color.urgent
+    if (low) return bar ? bar.urgent : Commons.Color.urgent
     return button.foreground
   }
 
