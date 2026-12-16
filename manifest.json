@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "xyzlab.alienware-battery",
   "name": "Alienware Battery",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "xyzlab",
   "license": "MIT",
   "description": "A battery indicator for the Omarchy bar without the power-profiles picker, so it does not fight Alienware thermal profiles. Shows charge, rate, time left, size and cycles, switches thermal profiles through alienwarectl, and can drop the panel refresh rate and the thermal profile when you unplug.",
